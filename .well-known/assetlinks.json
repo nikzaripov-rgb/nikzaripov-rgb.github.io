@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nikzaripov_rgb.twa",
+        "sha256_cert_fingerprints": ["5F:FD:0F:EA:DA:13:00:DD:F5:C4:BD:5E:EF:17:08:7C:B0:7F:CA:23:AB:9E:B8:1A:D8:B0:2D:64:90:75:24:45"]
+      }
+    }]
+
