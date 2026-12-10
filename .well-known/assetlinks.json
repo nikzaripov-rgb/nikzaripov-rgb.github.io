@@ -2,8 +2,8 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.nikzaripov_rgb.twa",
-        "sha256_cert_fingerprints": ["5F:FD:0F:EA:DA:13:00:DD:F5:C4:BD:5E:EF:17:08:7C:B0:7F:CA:23:AB:9E:B8:1A:D8:B0:2D:64:90:75:24:45"]
+        "package_name": "com.delimiletim.game",
+        "sha256_cert_fingerprints": ["A1:F4:88:51:4E:1A:2E:AF:5E:8D:9C:21:3F:E8:28:11:A9:AA:40:94:2D:EC:C9:8D:CE:0F:1E:33:C4:44:86:F4"]
       }
     }]
 
